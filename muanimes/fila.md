@@ -15,7 +15,7 @@ Arquivo: `story-invasao-dragon-ball.mp4` (diz "HOJE 16h e 23h", vale para qualqu
 | Ordem | Arquivo | Status | Legenda |
 | --- | --- | --- | --- |
 | 1 | meme-vai-dormir.mp4 | postado 2026-12-13 (manual, id 18124994794949794) | Marca aquele amigo que fazia isso 😂 Invasão Dragon Ball todo dia às 16h e 23h no MU Animes. Grátis no PC, link na bio. #muonline #muonlinebrasil #memesgamer #dragonball #mmorpg |
-| 2 | meme-cinco-minutinhos.mp4 | pendente | Manda pra quem sempre diz que é só 5 minutinhos 😂 MU Animes, grátis no PC: link na bio. #muonline #memes #mmorpg #animes #gamerbr |
+| 2 | meme-cinco-minutinhos.mp4 | postado 2026-12-13 tarde (id 18239875303326150) | Manda pra quem sempre diz que é só 5 minutinhos 😂 MU Animes, grátis no PC: link na bio. #muonline #memes #mmorpg #animes #gamerbr |
 | 3 | meme-mu-em-2005.mp4 | pendente | Manda pro amigo que jogava MU com você 👀 Agora tem Dragon Ball, Naruto, One Piece e Cavaleiros do Zodíaco. Grátis no PC, link na bio. #muonline #nostalgia #animes #muonlinebrasil #mmorpg |
 | 4 | reels-isso-ainda-e-mu.mp4 | pendente | Quem jogava MU com você? Manda pra ele 👇 MU Animes: invasões de Dragon Ball, Naruto, One Piece e Cavaleiros do Zodíaco todo dia, experiência 2000x. Grátis no PC, link na bio. #muonline #muonlinebrasil #animes #dragonball #nostalgia #mmorpg |
 | 5 | meme-guild-no-shenlong.mp4 | pendente | Marca sua guild 😂 Invasão Dragon Ball todo dia às 16h e 23h no MU Animes. Link na bio. #muonline #dragonball #memesgamer #mmorpg #gamerbr |
