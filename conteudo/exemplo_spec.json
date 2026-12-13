@@ -1,0 +1,31 @@
+{
+  "transitions": ["slideleft", "circleopen", "wipeup", "smoothleft", "zoomin", "slideup"],
+  "scenes": [
+    {"type": "chat", "start": 0, "end": 2.83,
+     "badge": "02:47 da manhã",
+     "title": "Ainda respondendo cliente de madrugada?", "hl": ["madrugada?"],
+     "chat_name": "Cliente", "chat_status": "digitando...",
+     "items": [["c", "Oi, tá aberto?"], ["c", "Quanto custa o plano?"], ["c", "Alguém aí???"]]},
+    {"type": "logo", "start": 2.83, "end": 5.42,
+     "title": "MeuBotZap", "subtitle": "faz isso por você"},
+    {"type": "list", "start": 5.42, "end": 9.0,
+     "badge": "Divulgação automática",
+     "title": "Posta nos seus grupos todo dia", "subtitle": "no horário certo, com proteção contra bloqueio",
+     "items": ["Textos", "Fotos", "Vídeos"]},
+    {"type": "list", "start": 9.0, "end": 12.1,
+     "badge": "Disparo no privado",
+     "title": "Mensagem para sua lista, uma por uma", "hl": ["sua", "lista,"],
+     "items": ["Intervalo de segurança", "Opção \"responda SAIR\""]},
+    {"type": "chat", "start": 12.1, "end": 17.78,
+     "badge": "Atendimento com IA 24h",
+     "title": "Atende até com o celular desligado", "hl": ["celular", "desligado"],
+     "chat_name": "MeuBotZap", "chat_status": "online 24h",
+     "items": [["c", "Vocês têm plano pra loja?"], ["b", "Temos sim! Posso te mostrar as opções agora mesmo."], ["c", "Perfeito, obrigado!"]]},
+    {"type": "qr", "start": 17.78, "end": 22.2,
+     "badge": "Menos de 1 minuto",
+     "title": "Conecte lendo um QR code", "hl": ["QR", "code"], "subtitle": "igual ao WhatsApp Web"},
+    {"type": "cta", "start": 22.2, "end": 28.6,
+     "title": "Teste grátis por 1 dia", "hl": ["grátis"], "subtitle": "sem cartão",
+     "button": "meubotzap.com", "items": ["Planos a partir de R$ 69/mês"]}
+  ]
+}
