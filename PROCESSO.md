@@ -1,6 +1,6 @@
 # Processo diário: Reel + Story do @meubotzap
 
-Cada execução (manhã e tarde) produz 1 vídeo e publica: 1 Reel e 1 Story no Instagram @meubotzap e o mesmo vídeo no TikTok do MeuBotZap.
+Cada execução (manhã e tarde) produz 1 vídeo e publica: 1 Reel e 1 Story no Instagram @meubotzap. Para o TikTok, entrega o vídeo e a legenda prontos para o dono postar no app.
 
 ## 1. Escolher a pauta
 - Leia `conteudo/meubotzap.md` (únicos fatos permitidos) e `conteudo/historico.csv`.
@@ -57,11 +57,10 @@ Cada execução (manhã e tarde) produz 1 vídeo e publica: 1 Reel e 1 Story no 
 - Windsor.ai, conector `instagram`, conta `17841480860669732`:
   - `create_video_post` com `video_url`, `caption` (gancho + 3 benefícios com ✅ + CTA + 6–8 hashtags), `share_to_feed: true`.
   - `create_story` com o mesmo `video_url`.
-- Windsor.ai, conector `tiktok_organic`, conta `_000ptzjnsHDi_EbicFtFjCWKgZ-cOWnv-ID` (MeuBotZap):
-  - `create_video_post` com o mesmo `video_url` e `caption` própria do TikTok: até 150 caracteres + 3 a 5 hashtags específicas
-    (ex.: #whatsappbusiness #automacao #vendasonline #infoprodutor #whatsapp), sem #fyp. Termine a legenda com
-    "Teste grátis no link da bio".
-  - Publica na hora (o TikTok não agenda). Se der erro, não repita: anote o erro no resumo final.
-    Se o erro disser que a URL/domínio não é aceito, avise no resumo: "O TikTok recusou o link do GitHub; precisa de outro jeito de hospedar o vídeo."
+- TikTok (MeuBotZap): NÃO publicar pelo Windsor. Em 13/12/2026 o TikTok recusou o link do GitHub (só aceita domínios
+  verificados para o app do Windsor). O dono posta pelo app do TikTok. Para isso, escreva a legenda do TikTok:
+  até 150 caracteres terminando em "Teste grátis no link da bio" + 3 a 5 hashtags específicas
+  (ex.: #whatsappbusiness #automacao #vendasonline #infoprodutor #whatsapp), sem #fyp,
+  e mande no resumo final o link do vídeo (URL raw do GitHub) e essa legenda, prontos para copiar.
 - Atualize o histórico com os media ids e faça push.
   Colunas: data, turno, tema, arquivo, reel_id, story_id, tiktok_id (deixe vazio se o TikTok falhar).
